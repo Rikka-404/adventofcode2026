@@ -1,0 +1,7 @@
+Win32
+Win64
+*.local
+*.res
+__recovery
+__history
+secrets.cfg
