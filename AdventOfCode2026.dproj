@@ -86,7 +86,7 @@
         <DCC_UnitSearchPath>.\lib\delphi-argparse\src\common;.\src;.\src\days;$(DCC_UnitSearchPath)</DCC_UnitSearchPath>
         <Manifest_File>(Ohne)</Manifest_File>
         <AppDPIAwarenessMode>none</AppDPIAwarenessMode>
-        <Debugger_RunParams>--verbose --year 2026 --day 2</Debugger_RunParams>
+        <Debugger_RunParams>--verbose --year 2026 --day 3</Debugger_RunParams>
         <Debugger_CWD>C:\Users\janho\Documents\Embarcadero\Studio\Projekte\AdventOfCode2026</Debugger_CWD>
     </PropertyGroup>
     <PropertyGroup Condition="'$(Cfg_1)'!=''">
@@ -124,6 +124,7 @@
         <DCCReference Include="src\days\DayFactory.pas"/>
         <DCCReference Include="src\days\Day2.pas"/>
         <DCCReference Include="src\days\Day1.pas"/>
+        <DCCReference Include="src\days\Day3.pas"/>
         <BuildConfiguration Include="Base">
             <Key>Base</Key>
         </BuildConfiguration>
