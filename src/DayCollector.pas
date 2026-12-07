@@ -80,7 +80,7 @@ begin
   HttpResponseString := HttpResponse.ContentAsString();
 
   // Build input data struct
-  DayData.Rows := HttpResponseString.Split([#13, #10]);
+  DayData.Rows := HttpResponseString.Trim.Split([#13, #10]);
   Result := DayData;
 end;
 

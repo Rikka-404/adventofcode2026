@@ -8,13 +8,18 @@ uses
   System.SysUtils,
   System.Net.HttpClient,
   AocParser in 'src\AocParser.pas',
-  DayCollector in 'src\DayCollector.pas';
+  DayCollector in 'src\DayCollector.pas',
+  DayFactory in 'src\days\DayFactory.pas',
+  DayInterface,
+  Day1 in 'src\days\Day1.pas';
 
 var
   Parser: TAocParser;
   Arguments: TAocArguments;
   DayCollector: TDayCollector;
   DayData: TDayData;
+  DayFactory: TDayFactory;
+  DaySolver: IDayInterface;
 
 begin
   ReportMemoryLeaksOnShutdown := True;
@@ -28,9 +33,10 @@ begin
   DayCollector := TDayCollector.Create;
   DayData := DayCollector.GetDayData(Arguments.Year, Arguments.Day);
 
-  // TODO: Call puzzle day solver instead of this crap
-  for var Row in DayData.Rows do
-    Writeln(Row);
+  // Solve the damn puzzle
+  DayFactory := TDayFactory.Create;
+  DaySolver := DayFactory.CreateDay(Arguments.Day);
+  DaySolver.Solve(Arguments.Part, DayData);
 
   // Program end
   Writeln('Press ENTER to quit...');
