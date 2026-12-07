@@ -11,6 +11,7 @@ uses
   DayCollector in 'src\DayCollector.pas',
   DayFactory in 'src\days\DayFactory.pas',
   DayInterface,
+  Day2 in 'src\days\Day2.pas',
   Day1 in 'src\days\Day1.pas';
 
 var

@@ -122,6 +122,7 @@
         <DCCReference Include="src\AocParser.pas"/>
         <DCCReference Include="src\DayCollector.pas"/>
         <DCCReference Include="src\days\DayFactory.pas"/>
+        <DCCReference Include="src\days\Day2.pas"/>
         <DCCReference Include="src\days\Day1.pas"/>
         <BuildConfiguration Include="Base">
             <Key>Base</Key>
